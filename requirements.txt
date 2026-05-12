@@ -1,0 +1,6 @@
+ccxt
+pandas
+requests
+python-telegram-bot
+anthropic
+schedule
